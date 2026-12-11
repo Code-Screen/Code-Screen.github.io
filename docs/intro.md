@@ -21,3 +21,5 @@ This guide is broken into the following sections:
 * [Live Coding With Context](live-coding-with-context.md)
 * [CodeScreen API](api-authentication)
 * [FAQ](handling-github-404-error.md)
+
+If you are a candidate, please read our [candidate user guide](https://docs.codescreen.com/candidates/#/intro) instead.
