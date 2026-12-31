@@ -1,7 +1,7 @@
 # CodeScreen User Guide
 
 ### Introduction
-CodeScreen is the real-world developer assessment platform, allowing you to accelerate your hiring by screening developers fairly, quickly, and accurately.
+CodeScreen is assessment infrastructure for take-home tests. You send your own take-home test, CodeScreen scores it, and the submission becomes the basis for your follow-up interview.
 
 <p>
 
@@ -9,8 +9,7 @@ The goal of this user guide is to provide you with all the information and guida
 
 This guide is broken into the following sections:
 
-* [Creating Custom Assessments](custom-assessment-concepts.md)
-* [Creating Library Assessments](selecting-library-assessment.md)
+* [Creating Assessments](custom-assessment-concepts.md)
 * [Sending Assessments](sending-assessments.md)
 * [Viewing Candidates](viewing-candidates.md)
 * [Viewing Candidate Report](viewing-candidate-report.md)
@@ -18,7 +17,6 @@ This guide is broken into the following sections:
 * [Email Templates](editing-email-templates.md)
 * [Managing Users](adding-users.md)
 * [Anonymizing Candidates](anonymizing-candidates.md)
-* [Live Coding With Context](live-coding-with-context.md)
 * [CodeScreen API](api-authentication)
 * [FAQ](handling-github-404-error.md)
 
