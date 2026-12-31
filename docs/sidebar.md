@@ -92,7 +92,7 @@
   - [Greenhouse](integrating-greenhouse-with-codescreen.md)
   - [Workable](integrating-workable-with-codescreen.md)
   - [JazzHR](https://help.jazzhr.com/s/article/Integrating-JazzHR-with-CodeScreen)
-  - [Recruitee](integrating-recruitee-with-codescreen.md)
+  - [Tellent Recruitee](integrating-recruitee-with-codescreen.md)
   - [Teamtailor](integrating-teamtailor-with-codescreen.md)
   - [Ashby](integrating-ashby-with-codescreen.md)
   - [Lever](integrating-lever-with-codescreen.md)
