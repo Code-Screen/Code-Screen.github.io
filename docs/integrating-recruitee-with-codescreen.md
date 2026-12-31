@@ -1,21 +1,21 @@
-# Integrating Recruitee with CodeScreen
+# Integrating Tellent Recruitee with CodeScreen
 
 <figure>
   <figcaption style="font-style: italic;"></figcaption>
   </br>
-  <img style="max-width: 40%; max-height: 50%;" src="recruitee.jpeg" alt="Recruitee Logo"/>
+  <img style="max-width: 40%; max-height: 50%;" src="Tellnet_Recruitee_Logo.png" alt="Recruitee Logo"/>
 </figure>
 
-The `CodeScreen` integration with `Recruitee` allows you to do the following:
+The `CodeScreen` integration with `Tellent Recruitee` allows you to do the following:
 
-* Invite candidates to take CodeScreen assessments directly from the Recruitee platform.
-* Have candidate CodeScreen assessment reports automatically attach to their Recruitee candidate profile and their scores displayed.
+* Invite candidates to take CodeScreen assessments directly from the Tellent Recruitee platform.
+* Have candidate CodeScreen assessment reports automatically attach to their Tellent Recruitee candidate profile and their scores displayed.
 
 The integration is quick and straightforward. It works as follows:
 
-### 1. Enable the Recruitee/CodeScreen Integration
+### 1. Enable the Tellent Recruitee/CodeScreen Integration
 To start, head over to the <a href="https://app.codescreen.com/integrations" target="_blank">Integrations</a> section on 
-the CodeScreen platform to view your Recruitee `API token`. Once you have your API token, go to the `Settings` section on Recruitee and then click `Apps and plugins` on the left  sidebar. Find CodeScreen in the `Integrations` list, click the `Integrate now` button, enter your API token, and click `Integrate`.
+the CodeScreen platform to view your Tellent Recruitee `API token`. Once you have your API token, go to `Marketplace > Categories > Assessments` in Tellent Recruitee and select CodeScreen to Integrate. Review the integration details, click Accept and Integrate then enter your API token, and click `Integrate`.
 
 <figure>
   <figcaption style="font-style: italic;"></figcaption>
@@ -35,7 +35,7 @@ the CodeScreen platform to view your Recruitee `API token`. Once you have your A
 an admin, please contact one of the admin users in your organization, and they will be able to make you an admin.
 
 ### 2. Send CodeScreen assessment to candidate
-Once the Recruitee <> CodeScreen integration is enabled for your organization, you will be able to send CodeScreen assessments to candidates from inside Recruitee.
+Once the Tellent Recruitee <> CodeScreen integration is enabled for your organization, you will be able to send CodeScreen assessments to candidates from inside Recruitee.
 
 To do this, click on a candidate, scroll down to the bottom of their profile page, and click the `Send assessment` button on the right of the CodeScreen box.
 
@@ -106,4 +106,4 @@ To view the full result report, click `Open`, where you’ll be taken to a page 
 
 And that’s it!
 
-If you are not currently using Recruitee and want to learn more about their platform, click <a href="https://recruitee.grsm.io/41woqjbhnyls" target="_blank">here</a>.
+If you are not currently using Tellent Recruitee and want to learn more about their platform, click <a href="https://recruitee.grsm.io/41woqjbhnyls" target="_blank">here</a>.
